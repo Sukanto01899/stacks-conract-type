@@ -1,0 +1,6 @@
+Role-based access control manages a simple admin and member allowlist.
+Key Capabilities
+
+Admin updates
+Add and remove members
+Read-only membership checks

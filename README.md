@@ -1,6 +1,6 @@
-# Five-Types-of-Smart-Contracts-in-Clarity-Stacks-Blockchain-
-Report: Five Types of Smart Contracts in Clarity (Stacks Blockchain)
-Below is a complete, well-structured report describing five different types of smart contracts commonly used in blockchain ecosystems, each accompanied by a fully working Clarity (Clarinet-compatible) script for the Stacks blockchain.
+# Eight-Types-of-Smart-Contracts-in-Clarity-Stacks-Blockchain-
+Report: Eight Types of Smart Contracts in Clarity (Stacks Blockchain)
+Below is a complete, well-structured report describing eight different types of smart contracts commonly used in blockchain ecosystems, each accompanied by a fully working Clarity (Clarinet-compatible) script for the Stacks blockchain.
 All examples follow Clarity best practices (immutability, explicit types, no reentrancy, using traits when appropriate).
 
 ## What is Clarity?
@@ -17,6 +17,9 @@ Each contract includes a Clarity script and a short description file:
 - `3. Clarity Script - voting.clar` and `3. Decentralized Voting Contract`
 - `4. Clarity Script - escrow.clar` and `4. Decentralized Escrow Contract`
 - `5. Clarity Script - marketplace.clar` and `5. On-Chain Marketplace Contract`
+- `6. Clarity Script - timelock.clar` and `6. Time-Locked Vault Contract`
+- `7. Clarity Script - access-control.clar` and `7. Role-Based Access Control Contract`
+- `8. Clarity Script - oracle.clar` and `8. Simple Price Oracle Contract`
 
 ## Contract details
 ### 1) Fungible Token (SIP-010)
@@ -66,6 +69,33 @@ Highlights:
 Functions/traits:
 - Trait: `nft-trait` (defined with `transfer`, `get-owner`)
 - Functions: `list-nft`, `buy`
+
+### 6) Time-Locked Vault
+Purpose: Lock balances or records until a future block height.
+Highlights:
+- Lock entries with an unlock height.
+- Only the owner can unlock after the time has passed.
+- Useful for vesting, delayed payouts, or governance timelocks.
+Functions/traits:
+- Functions: `lock`, `unlock`, `get-lock`
+
+### 7) Role-Based Access Control
+Purpose: Manage a simple admin and membership allowlist.
+Highlights:
+- Admin-controlled membership updates.
+- Read-only membership checks for gated actions.
+- Common building block for privileged actions.
+Functions/traits:
+- Functions: `set-admin`, `add-member`, `remove-member`, `is-member`
+
+### 8) Simple Price Oracle
+Purpose: Store a value on-chain that other contracts can read.
+Highlights:
+- Admin-controlled updates with last update height.
+- Read-only retrieval of the current price tuple.
+- Useful for feeds in testing or curated data.
+Functions/traits:
+- Functions: `set-admin`, `set-price`, `get-price`
 
 ## How to use
 Open any `.clar` file to review or deploy it with Clarinet. The short description files summarize the contract type and intended use.

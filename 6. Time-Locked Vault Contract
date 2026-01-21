@@ -1,0 +1,6 @@
+Time-locked vaults hold balances or records until a future block height.
+Key Capabilities
+
+Creating a lock with an unlock height
+Unlocking after the height has passed
+Reading lock details

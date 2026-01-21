@@ -1,0 +1,6 @@
+Price oracles store values on-chain for other contracts to read.
+Key Capabilities
+
+Admin-controlled updates
+Read current price and last update height
+Simple, auditable feed for testing or curated data
