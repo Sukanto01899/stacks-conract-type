@@ -1,0 +1,6 @@
+Multi-signature treasuries require multiple owners to approve payouts.
+Key Capabilities
+
+Admin-managed owner set and approval threshold
+Submit, approve, and execute outgoing STX transfers
+On-chain audit trail for all proposed transactions

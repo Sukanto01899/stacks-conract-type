@@ -1,6 +1,6 @@
-# Eight-Types-of-Smart-Contracts-in-Clarity-Stacks-Blockchain-
-Report: Eight Types of Smart Contracts in Clarity (Stacks Blockchain)
-Below is a complete, well-structured report describing eight different types of smart contracts commonly used in blockchain ecosystems, each accompanied by a fully working Clarity (Clarinet-compatible) script for the Stacks blockchain.
+# Ten-Types-of-Smart-Contracts-in-Clarity-Stacks-Blockchain-
+Report: Ten Types of Smart Contracts in Clarity (Stacks Blockchain)
+Below is a complete, well-structured report describing ten different types of smart contracts commonly used in blockchain ecosystems, each accompanied by a fully working Clarity (Clarinet-compatible) script for the Stacks blockchain.
 All examples follow Clarity best practices (immutability, explicit types, no reentrancy, using traits when appropriate).
 
 ## What is Clarity?
@@ -20,6 +20,8 @@ Each contract includes a Clarity script and a short description file:
 - `6. Clarity Script - timelock.clar` and `6. Time-Locked Vault Contract`
 - `7. Clarity Script - access-control.clar` and `7. Role-Based Access Control Contract`
 - `8. Clarity Script - oracle.clar` and `8. Simple Price Oracle Contract`
+- `9. Clarity Script - crowdfunding.clar` and `9. Crowdfunding Contract`
+- `10. Clarity Script - multisig.clar` and `10. Multi-Signature Treasury Contract`
 
 ## Contract details
 ### 1) Fungible Token (SIP-010)
@@ -96,6 +98,24 @@ Highlights:
 - Useful for feeds in testing or curated data.
 Functions/traits:
 - Functions: `set-admin`, `set-price`, `get-price`
+
+### 9) Crowdfunding
+Purpose: Raise funds toward a goal with a fixed deadline.
+Highlights:
+- Contributions are escrowed in-contract until the deadline.
+- Project owners can claim if the goal is met.
+- Contributors can refund if the goal is not met.
+Functions/traits:
+- Functions: `create-project`, `contribute`, `claim`, `refund`, `get-project`, `get-contribution`
+
+### 10) Multi-Signature Treasury
+Purpose: Require multiple owners to approve outgoing transfers.
+Highlights:
+- Admin-managed owner set and approval threshold.
+- On-chain transaction proposals with approval tracking.
+- Executable transfers only after enough approvals.
+Functions/traits:
+- Functions: `add-owner`, `remove-owner`, `set-threshold`, `submit-transaction`, `approve-transaction`, `execute-transaction`, `get-transaction`
 
 ## How to use
 Open any `.clar` file to review or deploy it with Clarinet. The short description files summarize the contract type and intended use.

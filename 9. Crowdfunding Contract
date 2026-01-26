@@ -1,0 +1,6 @@
+Crowdfunding pools contributions until a deadline and goal are reached.
+Key Capabilities
+
+Create funding projects with goal and deadline
+Accept contributions in STX and track pledged totals
+Claim funds on success or refund contributors on failure
